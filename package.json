@@ -60,6 +60,11 @@
     "release-it": "^20.2.0",
     "typescript": "^5.9.3"
   },
+  "overrides": {
+    "axios@<1.21.0": "1.21.0",
+    "zod@<4.6.0": "4.6.0",
+    "yargs@<18.1.0": "18.1.0"
+  },
   "peerDependencies": {
     "n8n-workflow": "*"
   }
