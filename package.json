@@ -62,5 +62,11 @@
   },
   "peerDependencies": {
     "n8n-workflow": "*"
+  },
+  "overrides": {
+    "axios@<1.21.0": "1.21.0",
+    "semver@<7.8.6": "7.8.6",
+    "yargs@<18.1.0": "18.1.0",
+    "zod@<4.6.0": "4.6.0"
   }
 }
