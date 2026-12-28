@@ -62,10 +62,5 @@
   },
   "peerDependencies": {
     "n8n-workflow": "*"
-  },
-  "overrides": {
-    "transliteration@<2.4.0": "2.4.0",
-    "js-base64@<3.9.11": "3.9.11",
-    "semver@>=7.0.0 <7.8.6": "7.8.6"
   }
 }
